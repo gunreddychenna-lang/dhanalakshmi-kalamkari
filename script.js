@@ -14,7 +14,7 @@ const APPS_SCRIPT_API_URL = 'https://script.google.com/macros/s/AKfycbzAXbuROmep
 const PRIMARY_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQVgsqxAaO2_LUzSAxUz_2P_WhdreXSnASw7x30UJFRiCHX4i6WR0yIkhtDuF0wrNTDydZfLPZHRfhx/pub?gid=100332201&single=true&output=csv';
 const BACKUP_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQVgsqxAaO2_LUzSAxUz_2P_WhdreXSnASw7x30UJFRiCHX4i6WR0yIkhtDuF0wrNTDydZfLPZHRfhx/pub?output=csv';
 
-const CONTACT_PHONE_NUMBER = '+918688025096';
+const CONTACT_PHONE_NUMBER = '+918341520379';
 // Dynamically uses current live domain
 const DOMAIN_URL = window.location.origin && window.location.origin !== 'null' 
     ? window.location.origin 

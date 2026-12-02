@@ -129,4 +129,3 @@ for p in products:
 xml_str = minidom.parseString(ET.tostring(rss, encoding='utf-8')).toprettyxml(indent="  ")
 with open('products.xml', 'w', encoding='utf-8') as f:
     f.write(xml_str)
-print(f"✅ Created 'products.xml' with keyword-rich product links.")

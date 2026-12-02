@@ -247,7 +247,7 @@ function updateGoogleImageSchemaAndMeta(product) {
                 "seller": {
                     "@type": "ClothingStore",
                     "name": "Dhanalakshmi Kalamkari Srikalahasti",
-                    "telephone": "+918688025096"
+                    "telephone": "+918341520379"
                 }
             }
         };
